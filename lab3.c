@@ -1,7 +1,9 @@
 #include <stdio.h>
 
 int main (){
-	char temp_array[30];
+	
+	
+	char temp_array[30];	
 	char user_input;
 	int i = 0;
 	
@@ -14,6 +16,11 @@ int main (){
 		i++;
 	
 	}
+	
+	// Task 1. Make a valid string input.
+	// To have this as a valid String input we need to Nullyfy it at the end
+	
+	temp_array[i] = '0';
 	
 	char reflected_array[i*2 + 1];
 	
