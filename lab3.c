@@ -5,7 +5,9 @@ int main (){
 	char user_input;
 	int i = 0;
 	
-	while (1){
+	printf("Please enter a word:\n");
+	
+	while (1){		
 		user_input = (char) getchar();
 		if (user_input == '\n') break;
 		temp_array[i] = user_input;
@@ -21,6 +23,6 @@ int main (){
 	}
 	
 	reflected_array[i*2] = '\0';
-	printf("The reflected Array String is: %s", reflected_array);	
+	printf("The reflected Array String is: %s\n", reflected_array);	
 	return 0;
 }
