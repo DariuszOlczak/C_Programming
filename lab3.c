@@ -7,10 +7,13 @@ int main (){
 	char user_input;
 	int i = 0;
 	
+	// Task 2. Non alphabetic country
+	int non_alpha_counter = 0;
+	
 	printf("Please enter a word:\n");
 	
 	while (1){		
-		user_input = (char) getchar();
+		user_input = (char) getchar();		
 		if (user_input == '\n') break;
 		temp_array[i] = user_input;
 		i++;
@@ -21,6 +24,9 @@ int main (){
 	// To have this as a valid String input we need to Nullyfy it at the end
 	
 	temp_array[i] = '0';
+	if (!((user_input >= 'A' && user_input <= 'Z') || (user_input >= 'a' && user_input <= 'z'))){
+			non_alpha_counter++;
+		}
 	
 	char reflected_array[i*2 + 1];
 	
@@ -30,6 +36,7 @@ int main (){
 	}
 	
 	reflected_array[i*2] = '\0';
-	printf("The reflected Array String is: %s\n", reflected_array);	
+	printf("The reflected Array String is: %s\n", reflected_array);
+	printf("Non alphabetic input: %d", non_alpha_counter);
 	return 0;
 }
