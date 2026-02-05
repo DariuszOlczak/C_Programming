@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main (){
+	char temp_array[30];
+	char user_input;
+	int i = 0;
+	
+	while (1){
+		user_input = (char) getchar();
+		if (user_input == '\n') break;
+		temp_array[i] = user_input;
+		i++;
+	
+	}
+	
+	char reflected_array[i*2 + 1];
+	
+	for (int j = 0; j < i; j++){
+		reflected_array[j] = temp_array[j];
+		reflected_array[i*2 -1 - j]	= temp_array[j];
+	}
+	
+	reflected_array[i*2] = '\0';
+	printf("The reflected Array String is: %s", reflected_array);	
+	return 0;
+}
